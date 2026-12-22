@@ -1,6 +1,6 @@
 {
     "name": "com.muratoreware.unitypdfviewer",
-    "version": "1.4.0",
+    "version": "2.0.0",
     "displayName": "UnityPDFViewer",
     "description": "A PDF viewer for Unity using SkiaSharp and PDFtoImage.",
     "unity": "6000.0",
